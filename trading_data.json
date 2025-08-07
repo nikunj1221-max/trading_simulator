@@ -1,0 +1,26 @@
+{
+  "cash": 4659.247955583501,
+  "initial_cash": 10000.0,
+  "holdings": {
+    "AAPL": 7,
+    "GOOGLE": 2
+  },
+  "transactions": [
+    {
+      "type": "BUY",
+      "symbol": "AAPL",
+      "quantity": 7,
+      "price": 115.45135533654181,
+      "total": 808.1594873557926,
+      "timestamp": "2025-08-07T13:48:42.248634"
+    },
+    {
+      "type": "BUY",
+      "symbol": "GOOGLE",
+      "quantity": 2,
+      "price": 2266.296278530353,
+      "total": 4532.592557060706,
+      "timestamp": "2025-08-07T13:56:38.058379"
+    }
+  ]
+}
