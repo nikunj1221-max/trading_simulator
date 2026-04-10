@@ -44,7 +44,7 @@ class Portfolio:
             else:
                 self.holdings[stock.symbol] = quantity
                 
-            # Record transaction
+            # to Record transaction
             self.transaction_history.append({
                 'type': 'BUY',
                 'symbol': stock.symbol,
