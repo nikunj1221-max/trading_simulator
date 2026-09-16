@@ -1,1 +1,1 @@
-Description  - 
+Trading simulator built in python 
